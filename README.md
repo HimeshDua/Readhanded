@@ -3,8 +3,8 @@
   <h1>Readhanded</h1>
   <p><strong>A free, open-source PWA for reading 12,000+ public-domain classics with a clean, distraction-free interface.</strong></p>
   <p>
-    <a href="https://librebooks.vercel.app/">Live Demo</a> •
-    <a href="https://github.com/HimeshDua/Librebooks">GitHub Repository</a>
+    <a href="https://readhanded.vercel.app/">Live Demo</a> •
+    <a href="https://github.com/HimeshDua/Readhanded">GitHub Repository</a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Next.js-16-black?style=flat&logo=next.js" alt="Next.js" />
@@ -17,6 +17,10 @@
 </div>
 
 ---
+
+## Design and contribution
+
+See the [design rules](design.md), [repository guide](AGENTS.md), and [skill catalog](docs/skills.md).
 
 ## ✨ Features
 
@@ -75,7 +79,7 @@ Follow these steps to set up the project locally.
 ### Clone Repository
 
 ```bash
-git clone https://github.com/HimeshDua/Librebooks.git readhanded
+git clone https://github.com/HimeshDua/Readhanded.git readhanded
 cd readhanded
 ```
 
