@@ -13,7 +13,12 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin),
-  verification: {google: 'ZqN_pVPqcbynnIC9mI9y7Zk3IDzxfkwuP9hapELyTuU'},
+  verification: {
+    google: [
+      'ZqN_pVPqcbynnIC9mI9y7Zk3IDzxfkwuP9hapELyTuU',
+      'nJJJOayUmdddPW1y1zzA-WneL8xB9iwcmFQmtt-v1Bo',
+    ],
+  },
   title: {default: siteName, template: `%s | ${siteName}`},
   description: siteDescription,
   applicationName: siteName,
